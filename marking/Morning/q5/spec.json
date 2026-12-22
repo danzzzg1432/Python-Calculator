@@ -1,0 +1,7 @@
+{
+    "marks": 10,
+    "modify_penalty": 1,
+    "complexity": [
+        {"run": "skewed", "limit": 0.05, "cap": 0, "note": "slower than O(n)"}
+    ]
+}

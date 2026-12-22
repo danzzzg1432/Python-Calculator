@@ -1,0 +1,14 @@
+COMP2521 26T3 Final Exam
+Question 13
+
+Index:            0    1    2    3    4    5    6    7    8    9    10
+Initial:                    DEL       13   2         20             5
+
+insert 9:
+
+delete 20:
+
+insert 22:
+
+insert 27:
+

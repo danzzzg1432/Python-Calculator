@@ -1,0 +1,87 @@
+Number of vertices: 40
+Number of edges: 39
+Edge 0 - 1: 1
+Edge 1 - 2: 8
+Edge 2 - 3: 15
+Edge 3 - 4: 22
+Edge 4 - 5: 6
+Edge 5 - 6: 13
+Edge 6 - 7: 20
+Edge 7 - 8: 4
+Edge 8 - 9: 11
+Edge 9 - 10: 18
+Edge 10 - 11: 2
+Edge 11 - 12: 9
+Edge 12 - 13: 16
+Edge 13 - 14: 23
+Edge 14 - 15: 7
+Edge 15 - 16: 14
+Edge 16 - 17: 21
+Edge 17 - 18: 5
+Edge 18 - 19: 12
+Edge 19 - 20: 19
+Edge 20 - 21: 3
+Edge 21 - 22: 10
+Edge 22 - 23: 17
+Edge 23 - 24: 1
+Edge 24 - 25: 8
+Edge 25 - 26: 15
+Edge 26 - 27: 22
+Edge 27 - 28: 6
+Edge 28 - 29: 13
+Edge 29 - 30: 20
+Edge 30 - 31: 4
+Edge 31 - 32: 11
+Edge 32 - 33: 18
+Edge 33 - 34: 2
+Edge 34 - 35: 9
+Edge 35 - 36: 16
+Edge 36 - 37: 23
+Edge 37 - 38: 7
+Edge 38 - 39: 14
+
+MST edges:
+Edge 0 - 1: 1
+Edge 23 - 24: 1
+Edge 10 - 11: 2
+Edge 33 - 34: 2
+Edge 20 - 21: 3
+Edge 7 - 8: 4
+Edge 30 - 31: 4
+Edge 17 - 18: 5
+Edge 4 - 5: 6
+Edge 27 - 28: 6
+Edge 14 - 15: 7
+Edge 37 - 38: 7
+Edge 1 - 2: 8
+Edge 24 - 25: 8
+Edge 11 - 12: 9
+Edge 34 - 35: 9
+Edge 21 - 22: 10
+Edge 8 - 9: 11
+Edge 31 - 32: 11
+Edge 18 - 19: 12
+Edge 5 - 6: 13
+Edge 28 - 29: 13
+Edge 15 - 16: 14
+Edge 38 - 39: 14
+Edge 2 - 3: 15
+Edge 25 - 26: 15
+Edge 12 - 13: 16
+Edge 35 - 36: 16
+Edge 22 - 23: 17
+Edge 9 - 10: 18
+Edge 32 - 33: 18
+Edge 19 - 20: 19
+Edge 6 - 7: 20
+Edge 29 - 30: 20
+Edge 16 - 17: 21
+Edge 3 - 4: 22
+Edge 26 - 27: 22
+Edge 13 - 14: 23
+Edge 36 - 37: 23
+
+New edge:
+Edge 0 - 39: 10
+
+Difference: -13

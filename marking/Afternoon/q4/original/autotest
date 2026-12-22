@@ -1,0 +1,67 @@
+#!/bin/bash
+
+# Runs every test in tests/ and reports the results.
+# Your output for each test is saved in tests/testN.out
+
+# !!! DO NOT MODIFY THIS FILE !!!
+
+prog="testQ4"
+cpu_limit=5         # seconds
+output_limit=20000  # blocks
+
+cd "$(dirname "$0")" || exit 1
+
+if ! errors="$(make 2>&1)"; then
+	echo "Compilation error"
+	echo
+	echo "$errors"
+	exit 1
+fi
+
+# make undefined behaviour stop the program instead of only warning
+export UBSAN_OPTIONS="halt_on_error=1:print_stacktrace=1"
+
+err="$(mktemp)"
+trap 'rm -f "$err"' EXIT
+
+# trailing whitespace is ignored
+normalise() {
+	sed 's/[[:space:]]*$//' "$1"
+}
+
+status=0
+for input in tests/test*.in; do
+	name="$(basename "$input" .in)"
+	num="${name#test}"
+	out="tests/$name.out"
+
+	{
+		(
+			ulimit -t "$cpu_limit"
+			ulimit -f "$output_limit"
+			exec "./$prog" < "$input" > "$out" 2> "$err"
+		)
+		code=$?
+	} 2> /dev/null
+
+	if [ "$code" -eq 152 ]; then     # SIGXCPU
+		echo "Test $num: Time limit exceeded"
+		status=1
+	elif [ "$code" -eq 153 ]; then   # SIGXFSZ
+		echo "Test $num: Output limit exceeded"
+		status=1
+	elif [ "$code" -ne 0 ]; then
+		echo "Test $num: Runtime error"
+		echo
+		cat "$err"
+		echo
+		status=1
+	elif [ "$(normalise "$out")" = "$(normalise "tests/$name.exp")" ]; then
+		echo "Test $num: Pass"
+	else
+		echo "Test $num: Incorrect output"
+		status=1
+	fi
+done
+
+exit $status

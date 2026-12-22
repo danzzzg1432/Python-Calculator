@@ -1,0 +1,13 @@
+COMP2521 26T3 Final Exam
+Question 12
+
+(a)
+Vertex:       A   B   C   D   E   F
+Distance:
+
+(b)
+Vertex:       A   B   C   D   E   F
+Predecessor:
+
+(c)
+

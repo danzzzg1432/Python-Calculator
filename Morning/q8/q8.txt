@@ -1,0 +1,9 @@
+COMP2521 26T3 Final Exam
+Question 8
+
+pop():
+push(1):
+push(1):
+peek():
+pop():
+

@@ -1,0 +1,16 @@
+Tree:
+
+       0
+      / \
+     /   \
+   -10   10
+   / \
+  /   \
+-20   -5
+
+Number of keys in hash table: 5
+Key -20: 0
+Key -10: 1
+Key -5: 0
+Key 0: 2
+Key 10: 0

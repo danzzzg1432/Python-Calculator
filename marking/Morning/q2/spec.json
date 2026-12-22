@@ -1,0 +1,8 @@
+{
+    "marks": 10,
+    "modify_penalty": 1,
+    "complexity": [
+        {"run": "balanced", "limit": 0.3, "cap": 0, "note": "slower than O(n*h_m + m*h_n)"},
+        {"run": "skewed", "limit": 0.3, "cap": 8, "note": "slower than O(n + m)"}
+    ]
+}

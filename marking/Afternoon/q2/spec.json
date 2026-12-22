@@ -1,0 +1,9 @@
+{
+    "marks": 10,
+    "modify_penalty": 1,
+    "complexity": [
+        {"run": "balanced", "limit": 0.3, "cap": 0, "note": "slower than O(n log m + m)"},
+        {"run": "skewed", "limit": 0.1, "cap": 0, "note": "slower than O(n log m + m)"}
+    ],
+    "review": "timing cannot tell O(n log m + m) (max 8) from O(n + m) (max 10)"
+}

@@ -1,0 +1,17 @@
+Number of vertices: 5
+Number of edges: 4
+Edge 0 - 1: 2
+Edge 1 - 2: 3
+Edge 2 - 3: 50
+Edge 3 - 4: 1
+
+MST edges:
+Edge 3 - 4: 1
+Edge 0 - 1: 2
+Edge 1 - 2: 3
+Edge 2 - 3: 50
+
+New edge:
+Edge 2 - 0: 4
+
+Difference: 1

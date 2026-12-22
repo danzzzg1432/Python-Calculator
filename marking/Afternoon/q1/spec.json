@@ -1,0 +1,5 @@
+{
+    "marks": 10,
+    "forbid": ["loops", "arrays"],
+    "modify_penalty": 1
+}

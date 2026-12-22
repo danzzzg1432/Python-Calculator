@@ -1,0 +1,9 @@
+COMP2521 26T3 Final Exam
+Question 14
+
+insert(2):
+
+insert(14):
+
+delete():
+

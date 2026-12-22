@@ -1,0 +1,9 @@
+Tree:
+
+  5
+ / \
+3   8
+
+List: [3, 5, 8]
+
+In tree but not list: 

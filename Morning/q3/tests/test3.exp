@@ -1,0 +1,13 @@
+Number of vertices: 3
+Number of edges: 2
+Edge 0 - 1: 4
+Edge 1 - 2: 6
+
+MST edges:
+Edge 0 - 1: 4
+Edge 1 - 2: 6
+
+New edge:
+Edge 0 - 2: 3
+
+Difference: -3

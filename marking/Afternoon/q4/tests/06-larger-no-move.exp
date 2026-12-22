@@ -1,0 +1,3 @@
+Original heap: [X, 1, 2, 6, 9]
+Replace 2 with 7
+Updated heap: [X, 1, 7, 6, 9]

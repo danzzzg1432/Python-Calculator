@@ -1,0 +1,20 @@
+Tree:
+
+       50
+       / \
+      /   \
+     /     \
+    /       \
+   30       70
+  / \       / \
+ /   \     /   \
+20   40   60   80
+
+Number of keys in hash table: 7
+Key 20: 1
+Key 30: 3
+Key 40: 1
+Key 50: 7
+Key 60: 1
+Key 70: 3
+Key 80: 1

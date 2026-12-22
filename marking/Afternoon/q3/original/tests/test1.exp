@@ -1,0 +1,24 @@
+Number of vertices: 7
+Number of edges: 9
+Edge 0 - 1: 4
+Edge 0 - 3: 6
+Edge 0 - 4: 2
+Edge 1 - 2: 5
+Edge 1 - 3: 1
+Edge 2 - 5: 2
+Edge 2 - 6: 3
+Edge 3 - 5: 3
+Edge 4 - 5: 4
+
+MST edges:
+Edge 0 - 1: 4
+Edge 0 - 4: 2
+Edge 1 - 3: 1
+Edge 3 - 5: 3
+Edge 2 - 5: 2
+Edge 2 - 6: 3
+
+Edge to remove:
+Edge 1 - 3: 1
+
+Difference: 3

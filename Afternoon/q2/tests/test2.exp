@@ -1,0 +1,10 @@
+Tree:
+
+  20
+  / \
+ /   \
+10   30
+
+List: [10, 40]
+
+In tree but not list: 20, 30

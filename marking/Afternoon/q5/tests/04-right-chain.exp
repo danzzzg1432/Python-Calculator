@@ -1,0 +1,18 @@
+Tree:
+
+1
+ \
+  2
+   \
+    3
+     \
+      4
+       \
+        5
+
+Number of keys in hash table: 5
+Key 1: 4
+Key 2: 3
+Key 3: 2
+Key 4: 1
+Key 5: 0

@@ -1,0 +1,17 @@
+Tree 1:
+
+1
+ \
+  7
+   \
+    9
+
+Tree 2:
+
+1
+ \
+  8
+   \
+   10
+
+Symmetric difference: 7, 8, 9, 10

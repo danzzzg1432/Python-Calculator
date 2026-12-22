@@ -1,0 +1,16 @@
+Number of vertices: 4
+Number of edges: 4
+Edge 0 - 1: 1
+Edge 0 - 3: 20
+Edge 1 - 2: 2
+Edge 2 - 3: 3
+
+MST edges:
+Edge 0 - 1: 1
+Edge 1 - 2: 2
+Edge 2 - 3: 3
+
+Edge to remove:
+Edge 3 - 2: 3
+
+Difference: 17

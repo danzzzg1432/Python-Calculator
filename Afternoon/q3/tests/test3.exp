@@ -1,0 +1,14 @@
+Number of vertices: 3
+Number of edges: 3
+Edge 0 - 1: 4
+Edge 0 - 2: 9
+Edge 1 - 2: 6
+
+MST edges:
+Edge 0 - 1: 4
+Edge 1 - 2: 6
+
+Edge to remove:
+Edge 0 - 1: 4
+
+Difference: 5
